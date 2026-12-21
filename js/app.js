@@ -255,6 +255,7 @@ const TAB_TITLES = {
   calendar: "일정/캘린더",
   approval: "전자결재",
   contract: "전자계약",
+  certificate: "증명서 발급",
   attendance: "근태관리",
   accounting: "회계관리",
   sns: "SNS 운영",
@@ -959,6 +960,7 @@ function bindTabEvents(tab) {
   }
 
   if (tab === "support") bindSupportEvents();
+  if (tab === "certificate") bindCertificateEvents();
 
   if (tab === "corp") {
     $$("[data-corp-subtab]").forEach((b) =>

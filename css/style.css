@@ -393,3 +393,11 @@ table.kv td { padding: 7px 0; font-size: 13.5px; }
 .support-portal:hover { border-color: var(--primary); }
 .support-portal span { font-size: 11.5px; color: var(--muted); }
 @media (max-width: 480px) { .support-grid { grid-template-columns: 1fr; } .support-portals { grid-template-columns: 1fr; } .support-search { width: 100%; } }
+
+/* ---------- 증명서 발급 ---------- */
+.cert-issue { display: grid; grid-template-columns: 280px 1fr; gap: 20px; align-items: start; }
+.cert-preview { background: #eef0f4; border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+.cert-preview canvas { display: block; width: 100%; background: #fff; box-shadow: 0 1px 6px rgba(20, 24, 40, 0.14); }
+.cert-problem { color: var(--no); margin: 0; }
+@media (max-width: 860px) { .cert-issue { grid-template-columns: 1fr; } }
+.cert-panel { margin-bottom: 16px; }
